@@ -1,0 +1,31 @@
+{
+  "validLogin": {
+    "username": "Admin",
+    "password": "admin123",
+    "expectedMessage": "/dashboard/"
+  },
+
+  "invalidLogin": {
+    "username": "Admin123",
+    "password": "admin1234",
+    "expectedErrorMessage": "Invalid credentials"
+  },
+
+  "emptyUsername": {
+    "username": "",
+    "password": "admin123",
+    "expectedErrorMessage": "Required"
+  },
+
+  "emptyPassword": {
+    "username": "Admin",
+    "password": "",
+    "expectedErrorMessage": "Required"
+  },
+
+  "emptyCredentials": {
+    "username": "",
+    "password": "",
+    "expectedErrorMessage": "Required"
+  }
+}
