@@ -18,4 +18,7 @@ export class NavigationPage{
     async clickAdminLink(){
          await WebElementUtil.clickElement(this.adminLink);
     }
+    // async clickPimLink(){
+    //     await WebElementUtil.clickElement(this.pimLink);
+    // }
 }
